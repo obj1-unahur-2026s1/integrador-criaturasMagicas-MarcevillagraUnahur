@@ -15,6 +15,9 @@ class Criatura {
       return poderMagico
     }
     method ritualDeCambio()= rolEnElParque.siguienteRol(self)
+    method esFormidable() {
+      return self.esAstuto() || rolEnElParque.esExtraOrdinario(self)
+    }
 
 }
 
